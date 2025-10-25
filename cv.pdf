@@ -1,0 +1,148 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 1200
+>>
+stream
+BT
+/F1 18 Tf
+72 720 Td
+(ALEX JOHNSON) Tj
+0 -30 Td
+/F1 12 Tf
+(Creative Designer & Developer) Tj
+0 -20 Td
+(alex.johnson@email.com | +1 (555) 123-4567 | New York, NY) Tj
+
+0 -40 Td
+/F1 14 Tf
+(EDUCATION) Tj
+0 -20 Td
+/F1 12 Tf
+(Bachelor of Science in Computer Science) Tj
+0 -15 Td
+(University of Technology | 2021 - 2025) Tj
+0 -10 Td
+(GPA: 3.8/4.0) Tj
+
+0 -30 Td
+/F1 14 Tf
+(TECHNICAL SKILLS) Tj
+0 -20 Td
+/F1 12 Tf
+(Programming Languages: JavaScript, Python, Java, C++) Tj
+0 -15 Td
+(Web Technologies: React.js, Node.js, HTML5, CSS3, MongoDB) Tj
+0 -15 Td
+(Design Tools: Adobe Creative Suite, Figma, Sketch) Tj
+0 -15 Td
+(Other: Git/GitHub, UI/UX Design, Responsive Design) Tj
+
+0 -30 Td
+/F1 14 Tf
+(EXPERIENCE) Tj
+0 -20 Td
+/F1 12 Tf
+(Frontend Developer Intern | Tech Startup | Summer 2024) Tj
+0 -15 Td
+(- Developed responsive web applications using React.js) Tj
+0 -15 Td
+(- Collaborated with design team to implement UI/UX improvements) Tj
+0 -15 Td
+(- Reduced page load time by 40% through optimization) Tj
+
+0 -25 Td
+(UI/UX Design Freelancer | 2023 - Present) Tj
+0 -15 Td
+(- Created modern website designs for 15+ clients) Tj
+0 -15 Td
+(- Specialized in mobile-first responsive design) Tj
+0 -15 Td
+(- Maintained 98% client satisfaction rate) Tj
+
+0 -30 Td
+/F1 14 Tf
+(PROJECTS) Tj
+0 -20 Td
+/F1 12 Tf
+(E-Commerce Platform | React.js, Node.js, MongoDB) Tj
+0 -15 Td
+(- Full-stack web application with payment integration) Tj
+0 -15 Td
+(- Implemented advanced filtering and search functionality) Tj
+
+0 -20 Td
+(Fitness Tracker Mobile App | React Native, Firebase) Tj
+0 -15 Td
+(- Cross-platform mobile app with real-time data sync) Tj
+0 -15 Td
+(- Integrated with health APIs for comprehensive tracking) Tj
+
+0 -30 Td
+/F1 14 Tf
+(CERTIFICATIONS) Tj
+0 -20 Td
+/F1 12 Tf
+(- Google UX Design Professional Certificate \(2024\)) Tj
+0 -15 Td
+(- AWS Cloud Practitioner \(2023\)) Tj
+0 -15 Td
+(- Meta Frontend Developer Certificate \(2023\)) Tj
+
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000060 00000 n 
+0000000120 00000 n 
+0000000290 00000 n 
+0000001540 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1610
+%%EOF
